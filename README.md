@@ -1,6 +1,6 @@
  # Hi, I'm Dhruv 👋
 
-🎓 3rd Year BTech Student  
+🎓 4th Year BTech Student  
 🔐 Cyber Security Enthusiast  
 💻 Skilled in C, C++, Python, Machine Learning  
 
