@@ -7,7 +7,7 @@
 ---
 
 ## 🚀 Projects
-- Food Delivery Time Prediction (ML)  
+- Endpoint Security Monitoring with Wazuh 
 - Keylogger Detection System  
 
 ---
